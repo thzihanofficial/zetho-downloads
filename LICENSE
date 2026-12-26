@@ -1,0 +1,130 @@
+ZETHO — PROPRIETARY SOFTWARE LICENSE AGREEMENT
+All Rights Reserved
+
+Copyright (c) 2026 Zetho — THZ Production
+Website: https://zetho.vercel.app
+Contact: tasnimulzihan00@gmail.com
+
+================================================================================
+1. OWNERSHIP & COPYRIGHT
+================================================================================
+This repository, including all source code, frontend and backend modules,
+server functions, database schemas, SQL migrations, UI/UX designs, claymorphic
+styling systems, branding, logos, icons, typography configurations, copy,
+documentation, service workers, and offline assets (collectively, the
+"Software"), comprising the Zetho platform, is the exclusive proprietary
+property of THZ Production ("Owner: Tasnimul Hasan Zihan").
+
+The Software is protected by applicable international copyright, trademark,
+trade secret, and intellectual property laws. No title to or ownership of the
+Software or any associated intellectual property rights is transferred under
+this License.
+
+================================================================================
+2. RESTRICTIONS (ALL RIGHTS RESERVED)
+================================================================================
+Except as expressly authorized in writing by THZ Production, you may NOT:
+
+  (a) Copy, reproduce, clone, mirror, republish, upload, post, transmit, or
+      distribute the Software or any substantial portion of it, in source or
+      compiled form;
+  (b) Modify, adapt, translate, merge, or create derivative works based on the
+      Software;
+  (c) Sell, resell, rent, lease, sublicense, lend, assign, or otherwise
+      commercially exploit the Software or grant third parties access to it as
+      a standalone product, template, or competing service;
+  (d) Remove, alter, obscure, or bypass any copyright, trademark, proprietary,
+      licensing, security, authentication, rate-limiting, moderation, or
+      access-control notices or mechanisms within the Software;
+  (e) Use the "Zetho" name, logo, visual brand identity, or "THZ Production"
+      trademarks in any manner that implies endorsement, affiliation, or
+      ownership without prior written consent.
+
+================================================================================
+3. AUTHORIZED USE
+================================================================================
+Authorized team members, maintainers, and contractors expressly approved by
+THZ Production may access, inspect, build, test, and deploy the Software solely
+for the internal development, operation, maintenance, and hosting of the
+official Zetho platform (and its approved staging/preview environments).
+
+Any permission granted under this section is non-exclusive, non-transferable,
+and revocable at any time by THZ Production.
+
+================================================================================
+4. THIRD-PARTY OPEN-SOURCE DEPENDENCIES
+================================================================================
+The Software integrates third-party open-source libraries and packages (such as
+React, TypeScript, Vite, Tailwind CSS, Express, Supabase JS, Zod, Motion, GSAP,
+Lenis, Lucide React, Nodemailer, Upstash Redis, Google GenAI SDK, and their
+respective transitive dependencies).
+
+This proprietary License does NOT override or restrict the rights granted under
+the respective open-source licenses of those third-party packages. Each
+dependency remains the property of its respective authors and copyright holders
+and is governed by its own applicable license (e.g., MIT, Apache-2.0, ISC, BSD).
+
+================================================================================
+5. THIRD-PARTY DATA, MEDIA & TRADEMARK NOTICES
+================================================================================
+  - TMDB Attribution:
+    This product uses the TMDB API but is not endorsed or certified by TMDB.
+    Metadata fetched from The Movie Database (TMDB) remains subject to TMDB's
+    applicable API terms and attribution requirements.
+
+  - Film, Series & Anime Media:
+    All movie, web-series, and anime titles, posters, backdrop images, film
+    stills, cast portraits, studio names, logos, trailers (e.g., YouTube
+    embeds), and trademarks displayed or referenced through Zetho remain the
+    sole property of their respective studios, distributors, networks, and
+    copyright holders. They are referenced strictly for editorial discovery,
+    identification, commentary, and review purposes. Zetho does not host,
+    upload, stream, or distribute full-length copyrighted films or episodes.
+
+  - User-Generated Content:
+    Community reviews, ratings, comments, profile avatars, and World Chat
+    messages submitted by users are governed by the Zetho Terms of Service
+    (/terms) and Privacy Policy (/privacy).
+
+================================================================================
+6. NO WARRANTY
+================================================================================
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS PROVIDED
+"AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE, TITLE, NON-INFRINGEMENT, UNINTERRUPTED AVAILABILITY, OR
+ERROR-FREE OPERATION.
+
+================================================================================
+7. LIMITATION OF LIABILITY
+================================================================================
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL
+THZ PRODUCTION, ITS FOUNDERS, MAINTAINERS, OR CONTRIBUTORS BE LIABLE FOR ANY
+CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR
+OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE
+OR OTHER DEALINGS IN THE SOFTWARE, INCLUDING INDIRECT, INCIDENTAL, SPECIAL,
+CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR LOSS OF DATA, REVENUE, OR PROFITS.
+
+================================================================================
+8. TERMINATION
+================================================================================
+Any violation of the terms of this License automatically terminates any
+permission granted to access or use the Software. Upon termination, you must
+immediately cease all use of the Software and destroy or permanently delete
+all copies in your possession or control. Sections 1, 2, 4, 5, 6, 7, and 9
+survive termination.
+
+================================================================================
+9. LICENSING INQUIRIES & LEGAL CONTACT
+================================================================================
+For written licensing requests, permissions, copyright notices, takedown
+inquiries, or legal questions regarding Zetho, please contact:
+
+  Organization : THZ Production (Zetho)
+  Website      : https://zetho.vercel.app
+  Email        : tasnimulzihan00@gmail.com
+  Terms        : https://zetho.vercel.app/terms
+  Privacy      : https://zetho.vercel.app/privacy
+
+================================================================================
+(c) 2026 Zetho — THZ Production. All Rights Reserved.
